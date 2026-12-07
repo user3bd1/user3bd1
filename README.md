@@ -1,6 +1,6 @@
 # Hi, I'm Abdallah Abufayad 👋
 
-**Junior Full-Stack Software Engineer building web and mobile apps with C#/.NET, Angular, TypeScript and React Native.**
+**Junior Full-Stack Software Engineer building web and mobile apps with C#/.NET, Angular,React, TypeScript and React Native.**
 
 I enjoy taking projects from idea to working software: designing APIs and data models, building responsive front ends, and deploying with Docker and cloud services. My recent work spans e-commerce, mobile shopping, serverless APIs on AWS, and DevOps deployments.
 
